@@ -1,0 +1,60 @@
+{
+  "name": "nyff-hr-desktop",
+  "productName": "NYFF HR",
+  "version": "0.1.0",
+  "description": "NYFF HR — FaceID davomat va HR tizimi, New York Fast Food versiyasi (NYFF markaziga Kirish / Chiqish hodisalari) — desktop (backend + UI)",
+  "author": "ID GROUP",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "prepare-app": "node scripts/prepare.js",
+    "start": "node scripts/start.js",
+    "build": "npm run prepare-app && electron-builder --win",
+    "build:only": "electron-builder --win"
+  },
+  "build": {
+    "appId": "uz.idgroup.hr.nyff",
+    "productName": "NYFF HR",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "splash.html",
+      "logo.png",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "app-resources",
+        "to": ".",
+        "filter": [
+          "frontend/**/*",
+          "backend/**/*"
+        ]
+      }
+    ],
+    "npmRebuild": false,
+    "win": {
+      "icon": "build/icon.png",
+      "target": "nsis",
+      "artifactName": "NYFF-HR-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": true,
+      "allowToChangeInstallationDirectory": true,
+      "runAfterFinish": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "NYFF HR",
+      "include": "build/installer.nsh"
+    }
+  },
+  "devDependencies": {
+    "electron": "^44.9.3",
+    "electron-builder": "^26.15.3"
+  }
+}
