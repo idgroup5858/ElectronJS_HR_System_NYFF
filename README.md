@@ -53,5 +53,10 @@ npm start            # dev: app-resources/ dan ishga tushirish (avval npm run pr
 npm start -- --hidden
 ```
 
+Windows ikonkasi — tayyor `build/icon.ico` (16…256, `build/icon.png` dan yasalgan). electron-builder 26 PNG'ni `.ico` ga
+o'zi o'girmoqchi bo'lganda uning ikonka vositasi (`icons@1.1.0`, wasm) ba'zi kompyuterlarda
+`WebAssembly.Memory(): could not allocate memory` bilan yiqiladi; tayyor `.ico` berilsa u chaqirilmaydi. `icon.png`
+o'zgarsa `icon.ico` ni ham qayta yasang (kamida 256×256 bo'lsin).
+
 `npm start` VS Code terminalida ham ishlaydi (`scripts/start.js` VS Code uzatadigan `ELECTRON_RUN_AS_NODE` ni olib tashlaydi).
 `HR_DESKTOP_DATA_DIR` — test uchun boshqa ma'lumotlar papkasi (o'z `config.json` i bilan).
