@@ -74,7 +74,9 @@ if (!fs.existsSync(migrations) || !fs.readdirSync(migrations).some((f) => f.ends
 for (const file of ['package.json', 'package-lock.json']) {
   fs.copyFileSync(path.join(BACKEND_SRC, file), path.join(BACKEND_OUT, file))
 }
-run('npm ci --omit=dev --no-audit --no-fund', BACKEND_OUT)
+// `--legacy-peer-deps`: qulf faylidagi versiyalar aynan olinadi. Aks holda npm dev-kutubxonalarning (webpack) peer
+// talabini internetdagi eng yangisi bilan solishtirib, "lock file not in sync" deb to'xtaydi.
+run('npm ci --omit=dev --legacy-peer-deps --no-audit --no-fund', BACKEND_OUT)
 
 for (const mod of ['@nestjs/core', 'typeorm', 'pg', 'bcrypt', 'sharp', 'dotenv']) {
   if (!fs.existsSync(path.join(BACKEND_OUT, 'node_modules', ...mod.split('/')))) {

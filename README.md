@@ -8,8 +8,10 @@ Reja: [../NestJS_HR_System_NYFF/PLAN.md](../NestJS_HR_System_NYFF/PLAN.md).
 
 Har NYFF filialida kassir kompyuteriga o'rnatiladi: terminal hodisalarini qabul qiladi (davomat, oylik, Telegram —
 odatdagidek) va Sozlamalar → **NYFF** da markaz manzili hamda filialning HR kaliti kiritilsa, terminalda **Kirish /
-Chiqish** bosib o'tilgan hodisalarni NYFF markaziga (`https://newyork24.uz`) yuboradi; hodisa bo'lmasa ham har 5
-daqiqada "tirikman" xabari ketadi. "NYFF Offline" (kassaning offline dasturi) bilan aloqasi yo'q.
+Chiqish** bosib o'tilgan hodisalarni NYFF markaziga (`https://fast.newyork24.uz`) yuboradi; hodisa bo'lmasa ham har 5
+daqiqada "tirikman" xabari ketadi. NYFF ulanganda oylik, ish rejasi, ruxsat va to'lovlar NYFF admin panelida ("HR davomat")
+yuritiladi — xodimlar ismi va o'tishlari markazga boradi, rasm bormaydi; Telegram boti ham hamma filialga bitta bo'lishi
+mumkin (admin panelda ulanadi). "NYFF Offline" (kassaning offline dasturi) bilan aloqasi yo'q.
 
 ## Qanday ishlaydi
 
