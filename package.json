@@ -1,7 +1,7 @@
 {
   "name": "nyff-hr-desktop",
   "productName": "NYFF HR",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "NYFF HR — FaceID davomat va HR tizimi, New York Fast Food versiyasi (NYFF markaziga Kirish / Chiqish hodisalari) — desktop (backend + UI)",
   "author": "ID GROUP",
   "license": "UNLICENSED",
